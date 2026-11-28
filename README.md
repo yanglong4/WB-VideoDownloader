@@ -6,6 +6,8 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+[English](README.en.md)
+
 ---
 
 ## 它解决什么问题
