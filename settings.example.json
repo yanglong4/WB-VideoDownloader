@@ -1,0 +1,8 @@
+{
+  "parallel": 3,
+  "autoConvert": "mp4",
+  "minSizeMB": 0,
+  "referer": "",
+  "userAgent": "",
+  "hwEncode": false
+}

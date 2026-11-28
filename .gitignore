@@ -1,0 +1,24 @@
+# 引擎二进制（第三方，不进仓库）
+bin/
+bin/*.exe
+
+# 本地生成的 token（首次运行随机生成）
+local-token.txt
+
+# 下载临时目录
+_dl_tmp/
+*.part
+*.tmp
+
+# 用户配置（可能含个人路径）
+settings.json
+
+# 运行时产物
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

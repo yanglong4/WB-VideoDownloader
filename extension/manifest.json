@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "视频下载器 · 网页视频推送",
+  "version": "1.4.0",
+  "description": "检测当前网页里的所有 HLS/MP4 视频流（支持一页多个视频，按视频标题命名），快捷键或一键推送到本机「视频下载器」并行下载。",
+  "permissions": [
+    "webRequest",
+    "storage",
+    "cookies",
+    "scripting",
+    "activeTab",
+    "tabs",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "http://127.0.0.1:17890/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "推送到视频下载器",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "push-all": {
+      "suggested_key": {
+        "default": "Alt+Shift+D",
+        "mac": "Alt+Shift+D"
+      },
+      "description": "不打开面板，直接把本页检测到的视频全部推送到下载器"
+    },
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S",
+        "mac": "Alt+Shift+S"
+      },
+      "description": "打开面板（可挑选要下的视频）"
+    }
+  }
+}
