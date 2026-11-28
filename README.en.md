@@ -10,6 +10,12 @@
 
 ---
 
+## Demo
+
+![WB-VideoDownloader demo](docs/demo.gif)
+
+---
+
 ## Why
 
 M3U8 / HLS videos are a stream of `.ts` segments — regular download managers (and Thunder) can't grab them. Command-line tools like yt-dlp and N_m3u8DL-RE do the job, but they're hostile to non-technical users.
