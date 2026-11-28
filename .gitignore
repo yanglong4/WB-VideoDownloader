@@ -25,3 +25,7 @@ desktop.ini
 
 # preview artifacts
 *_preview.png
+out/
+pkg/
+stage/
+启动.vbs
